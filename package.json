@@ -1,0 +1,14 @@
+{
+  "name": "@ВАШ_ЛОГИН/demo-package",
+  "version": "1.0.0",
+  "description": "Учебная JavaScript-библиотека для приветствий",
+  "main": "index.js",
+  "files": ["index.js"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com"
+  },
+  "publishConfig": {
+    "registry": "https://github.com"
+  }
+}
