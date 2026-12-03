@@ -6,7 +6,7 @@
   "files": ["index.js"],
   "repository": {
     "type": "git",
-    "url": "https://github.com"
+    "url": "https://github.com/ikkot66hgj/demo-package.git"
   },
   "publishConfig": {
     "registry": "https://github.com"
